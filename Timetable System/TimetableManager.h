@@ -6,11 +6,10 @@
 #include <vector>
 #include <string>
 
-// Forward declarations for classes used in TimetableManager
 class Room;
 class Lecturer;
 class StudentGroup;
-class Timetable;  // Assuming Timetable is another class
+class Timetable;  
 
 class TimetableManager {
 public:

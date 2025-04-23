@@ -6,14 +6,12 @@
 #include <vector>
 #include <iostream>
 
-// Forward declaration of Module class
-class Module;
 
 // Lecturer class  
 class Lecturer {
 public:
     std::string name;
-    std::vector<Module*> assignedModules;    // Now the compiler knows about Module due to the forward declaration.
+    std::vector<Module*> assignedModules;    
 
     Lecturer(std::string lecturerName) : name(lecturerName) {}
 };
@@ -39,7 +37,8 @@ public:
     }
 };
 
-// Module class (now defined after the Lecturer class)
+// Module class 
+
 class Module {
 public:
     std::string moduleName;
@@ -51,7 +50,7 @@ public:
 class Session {
 public:
     std::string sessionType;
-    std::string time;  // Format: "Day Hour"
+    std::string time;  
     Room* room;
     Lecturer* lecturer;
     StudentGroup* group;

@@ -14,10 +14,10 @@ public:
         : studentName(name), username(user), password(pass) {
     }
 
-    bool authenticate(const std::string& user, const std::string& pass) const {  // Add 'const'
+    bool authenticate(const std::string& user, const std::string& pass) const {  
         return username == user && password == pass;
     }
-    StudentGroup* group;  // Reference to the student's group
+    StudentGroup* group; 
     Student(std::string name, std::string user, std::string pass, StudentGroup* grp)
         : studentName(name), username(user), password(pass), group(grp) {
     }

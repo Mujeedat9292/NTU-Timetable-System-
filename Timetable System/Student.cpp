@@ -15,13 +15,13 @@ void Student::viewTimetable(TimetableManager& timetable) const {
 }
 
 
-// Search the timetable using a term
+
 void Student::searchTimetable(TimetableManager& timetable, const std::string& searchTerm) {
     std::cout << studentName << " - Searching for: " << searchTerm << " (within your group only)\n";
 
     bool found = false;
     for (const auto& session : timetable.getSessions()) {
-        if (session.group == group && (  // 🔒 Only sessions from this student's group
+        if (session.group == group && (  
             session.sessionType.find(searchTerm) != std::string::npos ||
             session.lecturer->name.find(searchTerm) != std::string::npos ||
             session.room->roomName.find(searchTerm) != std::string::npos)) {

@@ -13,7 +13,7 @@ public:
     std::vector<StudentGroup> groups;
     std::vector<Lecturer> lecturers;
     std::vector<Room> rooms;
-    std::vector<Student> students;  // ✅ This now works
+    std::vector<Student> students;  
 
     void addModule(std::string name);
     void editModule(int index, const std::string& newName);
