@@ -1,44 +1,83 @@
 # NTU Timetabling System
 
-## 📚 Overview
-This is a console-based C++ application that simulates a university timetabling system. It includes role-specific features for Admin and Student users.
+A console-based university timetabling application developed in C++ to manage academic scheduling, timetable administration and student timetable access.
 
-## 🎯 Features
+## Overview
 
-### Admin
-- Manage Modules, Rooms, Groups, Lecturers, Students
-- Create and Edit Timetables (Weekly)
-- Assign Lecturers and Schedule Sessions
-- Conflict Detection and Resolution
+The NTU Timetabling System is a C++ application designed to simulate the core operations of a university timetabling platform. It provides separate interfaces for administrators and students, allowing academic resources to be managed and weekly teaching schedules to be created, viewed and searched.
 
-### Student
-- View Weekly Timetables
-- Search Timetable by Lecturer, Module, Room
-- Export Timetable to CSV
+The project demonstrates object-oriented programming, application design, data management and scheduling logic.
 
-## 🛠️ Build Instructions
+## Key Features
 
-### Option 1: Visual Studio (Recommended for Windows)
-1. Open the `TimetableSystem.sln` in Visual Studio.
-2. Build the solution.
-3. Set the main file as the startup project.
-4. Run the application.
+### Administrator Functionality
+- Manage academic modules, rooms, student groups, lecturers and students.
+- Create, edit and manage weekly timetables.
+- Assign lecturers to teaching sessions.
+- Schedule academic sessions and manage room allocations.
+- Detect and handle timetable scheduling conflicts.
 
+### Student Functionality
+- View weekly academic timetables.
+- Search schedules by lecturer, module or room.
+- Export timetable information to CSV format.
 
+## Technologies and Concepts
 
-## 📁 Project Structure
+- **Language:** C++
+- **Development Environment:** Microsoft Visual Studio
+- **Build System:** Visual Studio Solution
+- **Concepts:** Object-Oriented Programming (OOP), modular software design, data management, scheduling logic and CSV file handling.
+
+## Project Structure
+
+```text
+NTU-Timetable-System/
+│
+├── SRC/       # C++ source and header files
+├── TESTS/     # Unit tests and test resources
+├── BUILD/     # Build configuration and solution files
+└── DOCS/      # Project documentation and diagrams
 ```
-.
-├── SRC/        # Source code files (.cpp, .h)
-├── TESTS/      # Unit tests, input/output, and README
-├── BUILD/      # Build configuration files (.sln, .vcxproj, Makefile)
-├── DOCS/       # Project report and diagrams (Submit separately)
-```
 
-## 🔖 Author
-Mujeedat Adeyemi — N1222659
+## Getting Started
 
-## 📅 Submission
-Module: SOFT20091 – Software Design and Implementation (SDI)
+### Prerequisites
+- Windows operating system
+- Microsoft Visual Studio
+- C++ development tools installed through Visual Studio
 
-NTU, 2025
+### Build and Run
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Mujeedat9292/NTU-Timetable-System-.git
+   ```
+
+2. Open the `TimetableSystem.sln` solution file in Visual Studio.
+3. Allow Visual Studio to load the project.
+4. Build the solution using **Build Solution**.
+5. Set the application project as the startup project if required.
+6. Run the application.
+
+## Learning Outcomes
+
+This project provided practical experience in:
+
+- Designing and developing a console-based application using C++.
+- Applying object-oriented programming principles.
+- Organising code into source files and reusable components.
+- Implementing role-based application functionality.
+- Working with timetable scheduling and conflict detection.
+- Exporting structured information into CSV files.
+
+## Author
+
+**Mujeedat Adeyemi**
+
+[GitHub Profile](https://github.com/Mujeedat9292)
+
+---
+
+*Developed as part of the Software Design and Implementation module at Nottingham Trent University.*
